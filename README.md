@@ -90,6 +90,30 @@ Recent releases:
 - **MCP and a local API.** The `stoicsoft_1audiotool` MCP entry gives your AI agents seventeen Sound tools, plus voice tools you switch on under Voice API. The local API answers on 127.0.0.1 only, and every caller needs a key you made.
 - **Other StoicSoft apps.** 1VideoTool and 1MarketingTool can ask to use your local voices (Beta). You approve each one, and it gets its own key.
 
+## Screenshots
+
+<p align="center"><img src="images/screenshots/01-dictate.jpg" alt="The Dictate page with the Paste as modes, a finished transcript and one correction from personal correction memory shown with Kept, Revert and Always use" width="100%"></p>
+<p align="center"><sub><b>Dictate.</b> Pick the microphone, language and model, choose how the text is pasted, and see each correction next to the rule that made it.</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/02-local-polish-and-styles.jpg" alt="Settings with Local Polish using an imported GGUF model and Styles by application rows that map apps to an output mode and style" width="380"><br><sub><b>Polish and styles by app.</b> A local model you import tidies grammar, and each application can get its own output mode and style.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/03-speech-models.jpg" alt="Settings, AI models: the list of Whisper speech models from tiny to large-v3 with sizes, Download buttons and the installed models marked" width="380"><br><sub><b>Speech models.</b> Download Whisper models inside the app, see what each one is good for, and switch between them.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/04-review-imported-clips.jpg" alt="The Review page listing three imported audio clips with their transcripts, players and Export, Delete and Learn buttons" width="380"><br><sub><b>Audio files and Review.</b> Dropped audio files become clips you can play, correct, teach from and export as captions.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/05-live-translation.jpg" alt="Settings with live translation on, German as the caption language, caption layout and network captions options, and the translation packs list" width="380"><br><sub><b>Live translation.</b> Choose the caption language and layout, share captions on your Wi-Fi, and download translation packs once.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/06-voice-api-voices.jpg" alt="Voice API, Voices tab: a trained voice named Bilingual narrator with its engine, reference transcript and a Vietnamese recording under Other languages" width="380"><br><sub><b>Voices.</b> A trained voice with its engine, reference recording and a second language recorded for it.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/07-voice-playground.jpg" alt="Voice API, Playground tab: a request in Vietnamese with OmniVoice, the generated audio waveform and the matching curl command" width="380"><br><sub><b>Voice API playground.</b> Try a voice on the local ElevenLabs-compatible API and copy the matching request as curl, Python or JavaScript.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/08-sound-perform.jpg" alt="Sound, Perform tab: the place Park, afternoon with two pads, a list of layers and a take being recorded" width="380"><br><sub><b>Sound.</b> Build the sound of a place from layers, move them on two pads and record a take.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/09-sound-library.jpg" alt="Sound, Library tab: starter lists by place and a queue of sounds being generated with Stable Audio 3 and ElevenLabs" width="380"><br><sub><b>Sound library.</b> Starter lists by place, with each sound generated on this computer or with your own ElevenLabs key.</sub></td>
+  </tr>
+</table>
+
 ## Updates
 
 1AudioTool updates itself. It reads `latest.json` from the latest release and verifies each update's `.sig` signature before installing, and the update window shows the version, its date and the full release notes first. Since 0.12.0, a new version downloads in the background and installs when you quit. Only published releases are served; drafts are not.
