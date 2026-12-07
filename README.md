@@ -32,15 +32,15 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v0.12.0](https://github.com/stoicsoft/1audiotool-releases/releases/tag/v0.12.0)**, released December 5, 2026.
+**Latest: [v0.13.0](https://github.com/stoicsoft/1audiotool-releases/releases/tag/v0.13.0)**, released December 7, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1AudioTool_0.12.0_aarch64.dmg`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.12.0/1AudioTool_0.12.0_aarch64.dmg) | 21 MB |
-| macOS, Intel | [`1AudioTool_0.12.0_x64.dmg`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.12.0/1AudioTool_0.12.0_x64.dmg) | 24 MB |
-| Windows installer | [`1AudioTool_0.12.0_x64-setup.exe`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.12.0/1AudioTool_0.12.0_x64-setup.exe) | 14 MB |
-| Linux, AppImage | [`1AudioTool_0.12.0_amd64.AppImage`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.12.0/1AudioTool_0.12.0_amd64.AppImage) | 172 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1AudioTool_0.12.0_amd64.deb`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.12.0/1AudioTool_0.12.0_amd64.deb) | 28 MB |
+| macOS, Apple silicon | [`1AudioTool_0.13.0_aarch64.dmg`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.13.0/1AudioTool_0.13.0_aarch64.dmg) | 23 MB |
+| macOS, Intel | [`1AudioTool_0.13.0_x64.dmg`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.13.0/1AudioTool_0.13.0_x64.dmg) | 26 MB |
+| Windows installer | [`1AudioTool_0.13.0_x64-setup.exe`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.13.0/1AudioTool_0.13.0_x64-setup.exe) | 14 MB |
+| Linux, AppImage | [`1AudioTool_0.13.0_amd64.AppImage`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.13.0/1AudioTool_0.13.0_amd64.AppImage) | 172 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1AudioTool_0.13.0_amd64.deb`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.13.0/1AudioTool_0.13.0_amd64.deb) | 28 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; both are signed and notarized. On Windows, use the x64 setup `.exe`. It is not Authenticode-signed, so SmartScreen warns on first run: choose **More info**, then **Run anyway**. On Ubuntu or Debian the `.deb` is the simpler install (`sudo apt install ./1AudioTool_*_amd64.deb`); on other 64-bit distributions use the AppImage, which on Ubuntu 24.04 and later needs the `libfuse2t64` package first. The `.app.tar.gz` files are what the in-app updater downloads. Speech models are downloaded inside the app, not with the installer.
@@ -48,20 +48,12 @@ On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; b
 Older versions are on the [Releases](https://github.com/stoicsoft/1audiotool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 0.12.0
+## What's new in 0.13.0
 
-- **Updates download by themselves and install when you quit.** A new version downloads in the background, even with the window hidden in the menu bar or tray, and installs the next time you quit 1AudioTool; closing the window is not quitting. **Restart to update** in the update window installs it at once.
-- **Download updates automatically,** in Settings, General, is on by default. A version you skipped is never downloaded, and neither is one a Pro license past its year of updates doesn't cover. A copy that can't update without your password, such as a Mac app run from its disk image or a Linux `.deb` install, waits for **Install and restart**.
-- **More frequent checks.** A running app now looks for updates every six hours as well as at launch.
-- **Fixed:** connecting your own ElevenLabs key on a Mac. The key is kept in your login keychain and stays connected after a restart.
-- **Fixed on Linux:** stopping a correction-analysis agent that ran past its time limit no longer closes your other programs on systems with an older `kill` command, such as Ubuntu 22.04.
+- **Your own endpoint as a sound source.** Sound → Sources has a third source beside Stable Audio 3 and your ElevenLabs key.
+- **Parakeet on Apple silicon.** On a Mac with Apple silicon and macOS 14 or later, Settings → AI models now offers NVIDIA's Parakeet TDT 0.6B, which runs on the Neural Engine and…
 
-Recent releases:
-
-- **0.11.1:** the first Linux builds (`.deb` and AppImage). The MCP entry agents use is now `stoicsoft_1audiotool`, and existing `oneaudiotool` entries move over by themselves. New voice tools let an agent list your voices and speak text in one of them, off until you switch them on.
-- **0.10.0:** Sound, a space for building the background sound of a place from layers, with sounds you generate on your side.
-
-[Full release notes](https://github.com/stoicsoft/1audiotool-releases/releases/tag/v0.12.0)
+[Full release notes](https://github.com/stoicsoft/1audiotool-releases/releases/tag/v0.13.0)
 <!-- /release:notes -->
 
 ## Features
