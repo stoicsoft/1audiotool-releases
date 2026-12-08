@@ -32,15 +32,15 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v0.13.0](https://github.com/stoicsoft/1audiotool-releases/releases/tag/v0.13.0)**, released December 7, 2026.
+**Latest: [v0.13.1](https://github.com/stoicsoft/1audiotool-releases/releases/tag/v0.13.1)**, released December 8, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1AudioTool_0.13.0_aarch64.dmg`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.13.0/1AudioTool_0.13.0_aarch64.dmg) | 23 MB |
-| macOS, Intel | [`1AudioTool_0.13.0_x64.dmg`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.13.0/1AudioTool_0.13.0_x64.dmg) | 26 MB |
-| Windows installer | [`1AudioTool_0.13.0_x64-setup.exe`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.13.0/1AudioTool_0.13.0_x64-setup.exe) | 14 MB |
-| Linux, AppImage | [`1AudioTool_0.13.0_amd64.AppImage`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.13.0/1AudioTool_0.13.0_amd64.AppImage) | 172 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1AudioTool_0.13.0_amd64.deb`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.13.0/1AudioTool_0.13.0_amd64.deb) | 28 MB |
+| macOS, Apple silicon | [`1AudioTool_0.13.1_aarch64.dmg`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.13.1/1AudioTool_0.13.1_aarch64.dmg) | 23 MB |
+| macOS, Intel | [`1AudioTool_0.13.1_x64.dmg`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.13.1/1AudioTool_0.13.1_x64.dmg) | 26 MB |
+| Windows installer | [`1AudioTool_0.13.1_x64-setup.exe`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.13.1/1AudioTool_0.13.1_x64-setup.exe) | 14 MB |
+| Linux, AppImage | [`1AudioTool_0.13.1_amd64.AppImage`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.13.1/1AudioTool_0.13.1_amd64.AppImage) | 172 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1AudioTool_0.13.1_amd64.deb`](https://github.com/stoicsoft/1audiotool-releases/releases/download/v0.13.1/1AudioTool_0.13.1_amd64.deb) | 28 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; both are signed and notarized. On Windows, use the x64 setup `.exe`. It is not Authenticode-signed, so SmartScreen warns on first run: choose **More info**, then **Run anyway**. On Ubuntu or Debian the `.deb` is the simpler install (`sudo apt install ./1AudioTool_*_amd64.deb`); on other 64-bit distributions use the AppImage, which on Ubuntu 24.04 and later needs the `libfuse2t64` package first. The `.app.tar.gz` files are what the in-app updater downloads. Speech models are downloaded inside the app, not with the installer.
@@ -48,12 +48,12 @@ On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; b
 Older versions are on the [Releases](https://github.com/stoicsoft/1audiotool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 0.13.0
+## What's new in 0.13.1
 
-- **Your own endpoint as a sound source.** Sound → Sources has a third source beside Stable Audio 3 and your ElevenLabs key.
-- **Parakeet on Apple silicon.** On a Mac with Apple silicon and macOS 14 or later, Settings → AI models now offers NVIDIA's Parakeet TDT 0.6B, which runs on the Neural Engine and…
+- **OpenCode 2 is found when it is installed only as `opencode2`.** OpenCode 2's npm package installs the command `opencode2` and no `opencode`, so Settings → Correction intelligence → Installed coding CLIs listed no…
+- **OpenCode's 2.x beta is shown as a beta.** The npm beta numbers itself 0.0.0, and the list showed it as version 0.0.0, older than any real OpenCode.
 
-[Full release notes](https://github.com/stoicsoft/1audiotool-releases/releases/tag/v0.13.0)
+[Full release notes](https://github.com/stoicsoft/1audiotool-releases/releases/tag/v0.13.1)
 <!-- /release:notes -->
 
 ## Features
